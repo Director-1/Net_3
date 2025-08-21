@@ -1,0 +1,183 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Исходные файлы">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Файлы заголовков">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Файлы ресурсов">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Архив сетей">
+      <UniqueIdentifier>{e82383dc-2140-4c48-9259-82bf699c2e75}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Представление весов сети">
+      <UniqueIdentifier>{f5fc14b2-0f54-4ea9-ab84-d713b2002aef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы прохода по сети">
+      <UniqueIdentifier>{2a68ce16-50c7-447c-886d-a285ee9a959f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы обучения сети">
+      <UniqueIdentifier>{8158ea99-db91-4827-9d2c-800a29ce8447}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы инициализации сетей">
+      <UniqueIdentifier>{a9d8b911-6988-4c95-8e27-d918d7a9ef97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Представление весов сети\Представление персептрона">
+      <UniqueIdentifier>{9c2eeb41-f11f-40c7-9beb-c3635e35014d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Представление весов сети\Представление персептрона\Слой">
+      <UniqueIdentifier>{e726927e-c50f-4aec-945a-9740d4ad92ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Представление весов сети\Представление персептрона\Слой\Подержка шаблона">
+      <UniqueIdentifier>{c7b316a0-3432-4f8c-882d-b50f6bf8cdcf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Представление весов сети\Представление персептрона\Слой\Реализация">
+      <UniqueIdentifier>{9e81921c-ee6e-4427-b737-18b1eddc94c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Представление весов сети\Представление персептрона\Слой\Обьявление">
+      <UniqueIdentifier>{8a1214aa-9fb3-45b7-a4d4-4fb9ae1d8d94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Представление весов сети\Представление персептрона\Слой\Реализация\Конструктор">
+      <UniqueIdentifier>{6959ce42-9549-4db6-b6f9-2d52b4545df0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Представление весов сети\Представление персептрона\Слой\Реализация\Сеттеры">
+      <UniqueIdentifier>{3dc8e73d-18ff-4b39-ba49-f3c90244f754}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Представление весов сети\Представление персептрона\Слой\Реализация\Геттеры">
+      <UniqueIdentifier>{2562b1df-520a-4d07-a415-80fd13bcd04f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы прохода по сети\Обьявление">
+      <UniqueIdentifier>{49c77c9a-b3d2-4fe2-8604-67ba76ccddc7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы прохода по сети\Реализация">
+      <UniqueIdentifier>{5f31839c-993b-4db3-8d37-557dd02102d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы прохода по сети\Подержка шаблона">
+      <UniqueIdentifier>{fa23a6cd-d91a-40ad-9f87-2ee3a2d6d41b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Представление весов сети\Представление персептрона\Слой\Реализация\Деструктор">
+      <UniqueIdentifier>{6ba83dae-d83c-439c-9eec-ff4d56f5da8f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы прохода по сети\Реализация\Сеттер">
+      <UniqueIdentifier>{1d3278c8-d1c0-40c3-b8b7-4688dfdcca13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы прохода по сети\Реализация\Конструктор">
+      <UniqueIdentifier>{294f4f5f-a730-48e0-9bbf-f216efd0ff57}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы прохода по сети\Реализация\Геттер">
+      <UniqueIdentifier>{bc58bbb4-8773-4264-b277-1b484a0cbde0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы прохода по сети\Реализация\Деструктор">
+      <UniqueIdentifier>{452cf4d3-cdca-4144-96c6-69561bd780ff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы прохода по сети\Реализация\Методы">
+      <UniqueIdentifier>{9d9118b8-ad21-4833-b559-e1c953186c4c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы обучения сети\Обьявление">
+      <UniqueIdentifier>{25fc19ae-76d5-42cc-a714-4ca3c96ac2db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы обучения сети\Реализация">
+      <UniqueIdentifier>{0df7a35d-1bb7-4ad7-85bb-716318dee0db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы обучения сети\Подержка шаблона">
+      <UniqueIdentifier>{6769de83-f3ce-4bf0-9fc4-c9a426ea4874}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы обучения сети\Реализация\Конструкторы">
+      <UniqueIdentifier>{391d6147-640c-4115-8450-2b467e0636f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы обучения сети\Реализация\Деструтор">
+      <UniqueIdentifier>{c8269e60-3359-4de2-b615-f46479fcf2ec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы обучения сети\Реализация\Сетерры">
+      <UniqueIdentifier>{e73df5ce-5642-4441-a19b-ab0f91b86b87}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы обучения сети\Реализация\Геттеры">
+      <UniqueIdentifier>{56c9a1de-8872-4c31-945d-555787a0c627}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Алгоритмы обучения сети\Реализация\Методы">
+      <UniqueIdentifier>{5efae6e5-dbc0-47a3-a72b-8ed2a3ae0f35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Архив сетей\Информация о сети">
+      <UniqueIdentifier>{0e7fce9b-db80-4ca2-9826-38867c11bf8c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Entry_point.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="Layer_representation_constructor.cpp">
+      <Filter>Архив сетей\Представление весов сети\Представление персептрона\Слой\Реализация\Конструктор</Filter>
+    </ClCompile>
+    <ClCompile Include="Layer_representation_seters.cpp">
+      <Filter>Архив сетей\Представление весов сети\Представление персептрона\Слой\Реализация\Сеттеры</Filter>
+    </ClCompile>
+    <ClCompile Include="Layer_representation_geter.cpp">
+      <Filter>Архив сетей\Представление весов сети\Представление персептрона\Слой\Реализация\Геттеры</Filter>
+    </ClCompile>
+    <ClCompile Include="Layer_representation_destructor.cpp">
+      <Filter>Архив сетей\Представление весов сети\Представление персептрона\Слой\Реализация\Деструктор</Filter>
+    </ClCompile>
+    <ClCompile Include="Direct_passage_seters.cpp">
+      <Filter>Архив сетей\Алгоритмы прохода по сети\Реализация\Сеттер</Filter>
+    </ClCompile>
+    <ClCompile Include="Direct_passage_constructor.cpp">
+      <Filter>Архив сетей\Алгоритмы прохода по сети\Реализация\Конструктор</Filter>
+    </ClCompile>
+    <ClCompile Include="Direct_passage_destructor.cpp">
+      <Filter>Архив сетей\Алгоритмы прохода по сети\Реализация\Деструктор</Filter>
+    </ClCompile>
+    <ClCompile Include="Direct_passage_metod.cpp">
+      <Filter>Архив сетей\Алгоритмы прохода по сети\Реализация\Методы</Filter>
+    </ClCompile>
+    <ClCompile Include="Direct_passage_geter.cpp">
+      <Filter>Архив сетей\Алгоритмы прохода по сети\Реализация\Геттер</Filter>
+    </ClCompile>
+    <ClCompile Include="Network_training_setters.cpp">
+      <Filter>Архив сетей\Алгоритмы обучения сети\Реализация\Сетерры</Filter>
+    </ClCompile>
+    <ClCompile Include="Network_training_metod.cpp">
+      <Filter>Архив сетей\Алгоритмы обучения сети\Реализация\Методы</Filter>
+    </ClCompile>
+    <ClCompile Include="Network_training_constructor.cpp">
+      <Filter>Архив сетей\Алгоритмы обучения сети\Реализация\Конструкторы</Filter>
+    </ClCompile>
+    <ClCompile Include="Network_training_destructor.cpp">
+      <Filter>Архив сетей\Алгоритмы обучения сети\Реализация\Деструтор</Filter>
+    </ClCompile>
+    <ClCompile Include="Out_wiacls.cpp">
+      <Filter>Архив сетей\Информация о сети</Filter>
+    </ClCompile>
+    <ClCompile Include="Network_training_getter.cpp">
+      <Filter>Архив сетей\Алгоритмы обучения сети\Реализация\Геттеры</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Layer_representation.h">
+      <Filter>Архив сетей\Представление весов сети\Представление персептрона\Слой\Обьявление</Filter>
+    </ClInclude>
+    <ClInclude Include="Layer_representation_union.h">
+      <Filter>Архив сетей\Представление весов сети\Представление персептрона\Слой\Подержка шаблона</Filter>
+    </ClInclude>
+    <ClInclude Include="Direct_passage.h">
+      <Filter>Архив сетей\Алгоритмы прохода по сети\Обьявление</Filter>
+    </ClInclude>
+    <ClInclude Include="Direct_passage_union.h">
+      <Filter>Архив сетей\Алгоритмы прохода по сети\Подержка шаблона</Filter>
+    </ClInclude>
+    <ClInclude Include="Network_training.h">
+      <Filter>Архив сетей\Алгоритмы обучения сети\Обьявление</Filter>
+    </ClInclude>
+    <ClInclude Include="Network_training_union.h">
+      <Filter>Архив сетей\Алгоритмы обучения сети\Подержка шаблона</Filter>
+    </ClInclude>
+    <ClInclude Include="Out_wiacls.h">
+      <Filter>Архив сетей\Информация о сети</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
